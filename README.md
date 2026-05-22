@@ -1,4 +1,4 @@
-# 🛡️ Hybrid URL Threat Detector
+# 🛡️ Malicious URL Threat Detector
 
 <p align="center">
 
@@ -24,7 +24,7 @@ https://huggingface.co/spaces/shreya934/hybrid-url-detector
 
 # 📌 Project Overview
 
-Hybrid URL Threat Detector is an AI-powered cybersecurity application that detects malicious URLs using a combination of:
+Malicious URL Threat Detector is an AI-powered cybersecurity application that detects malicious URLs using a combination of:
 
 - 🧠 Deep Learning (BiLSTM)
 - ⚡ Hybrid Rule-Based Threat Detection
